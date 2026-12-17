@@ -1,14 +1,14 @@
 <p align="center">
-  <a href="https://discord.com/users/344131223230087177"> <img align="center" src="https://lanyard.kyrie25.dev/api/344131223230087177?waveColor=222&waveSpotifyColor=212121&gradient=fff&borderRadius=25px&bg=000&animatedDecoration=false&hideNameplate=false&hideTimestamp=true&hideBadges=false&hideActivity=false&hideProfile=false&showDisplayName=false"/></a>
+  <a href="https://discord.com/users/344131223230087177"> <img align="center" src="https://lanyard.kyrie25.dev/api/1227331345680699435?waveColor=222&waveSpotifyColor=212121&gradient=fff&borderRadius=25px&bg=000&animatedDecoration=false&hideNameplate=false&hideTimestamp=true&hideBadges=false&hideActivity=false&hideProfile=false&showDisplayName=false"/></a>
   <br>
   <br>
   <a href="https://github.com/lockfilement">
     <img src="https://img.shields.io/badge/-GitHub-black?style=plastic&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://discord.com/users/344131223230087177">
+  <a href="https://discord.com/users/1227331345680699435">
     <img src="https://img.shields.io/badge/-Discord-black?style=plastic&logo=discord&logoColor=white" alt="Discord" />
   </a>
-  <a href="https://t.me/cargamentos">
+  <a href="https://t.me/seducirte">
     <img src="https://img.shields.io/badge/-Telegram-black?style=plastic&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
   <br>
