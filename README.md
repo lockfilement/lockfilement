@@ -1,5 +1,7 @@
 <p align="center">
-  <a href="https://discord.com/users/344131223230087177"> <img align="center" src="https://lanyard.kyrie25.dev/api/1227331345680699435?waveColor=222&waveSpotifyColor=212121&gradient=fff&borderRadius=25px&bg=000&animatedDecoration=false&hideNameplate=false&hideTimestamp=true&hideBadges=false&hideActivity=false&hideProfile=false&showDisplayName=false"/></a>
+  <a href="https://discord.com/users/1227331345680699435" target="_blank" rel="noopener noreferrer">
+    <img align="center" src="https://discord.bhoppi.ng/cards/discord?jwt=AQEJKxAAMVtbCBEgrAIwCTgCQP8B.z3DaqTQ-53lm0EVe"/>
+  </a>
   <br>
   <br>
   <a href="https://github.com/lockfilement">
@@ -12,13 +14,10 @@
     <img src="https://img.shields.io/badge/-Telegram-black?style=plastic&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
   <br>
-  <br>
   <img src="https://komarev.com/ghpvc/?username=doxiado-dev&color=gray&style=plastic" alt=":name" />
   <br>
   <br>
 </p>
-  <br>
-  <br>
 <p align="center">
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" title="Git"/></a>
