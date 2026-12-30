@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://discord.com/users/1227331345680699435" target="_blank" rel="noopener noreferrer">
-    <img align="center" src="https://discord.bhoppi.ng/cards/discord?jwt=AQEJKxAAMVtbCBEgrAIwCTgCQP8B.z3DaqTQ-53lm0EVe"/>
+    <img align="center" src="https://discord.beirut.cat/cards/discord?id=1227331345680699435"/>
   </a>
   <br>
   <br>
